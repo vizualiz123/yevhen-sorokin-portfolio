@@ -1,0 +1,6 @@
+
+User-agent: *
+Allow: /
+Disallow: /admin # Если решите сделать отдельный роут
+
+Sitemap: https://ysorokin.ch/sitemap.xml

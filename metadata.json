@@ -1,0 +1,11 @@
+{
+  "name": "Yevhen Sorokin Portfolio",
+  "short_name": "YS Art",
+  "description": "Professional 3D Artist Portfolio with AI integration.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "theme_color": "#050505",
+  "background_color": "#050505",
+  "display": "standalone"
+}
